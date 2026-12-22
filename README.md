@@ -5,7 +5,7 @@
 |     Phan Huỳnh Quốc Bảo      | 2001240038     |       [HocMay_BTCN_2001240038/](01_BaiTapCaNhan/HocMay_BTCN_2001240425/.zip)        |
 |         Trần Thanh Tâm  |   2001240425   |        [HocMay_BTCN_2001240425/](01_BaiTapCaNhan/HocMay_BTCN_2001240425/)         |
 |     Lương Ánh Chi      |   2001240050   |       [HocMay_BTCN_2001240050/](01_BaiTapCaNhan/HocMay_BTCN_2001240050/)          |
-|     Trương Hoài Bảo      |   2001240042   |                 |
+|     Trương Hoài Bảo      |   2001240042   |        [HocMay_BTCN_2001240050/](01_BaiTapCaNhan/HocMay_BTCN_2001240050/)         |
 # DA-01 · Cảnh báo sớm đột quỵ: học máy trên hồ sơ sức khỏe cộng đồng
 
 Đồ án kết thúc học phần Học máy · Nhóm 03 · Lớp 15DHTH09.
