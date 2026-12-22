@@ -35,7 +35,6 @@ Báo cáo PDF: `python analysis/tao_bao_cao.py` → `baocao.pdf` (đọc từ `r
 | `results/` | `.csv`, `.npz`, `.json` kết quả (có commit) |
 | `app/` | ứng dụng web 6 màn hình, xem `app/README_APP.md` |
 | `docs/` | tóm tắt giai đoạn 0, wireframe, mô tả người dùng, khai báo AI, tương phản màu |
-| `nhom/` | mẫu biên bản họp, bảng phân công, tự thuật (nhóm điền thông tin thật) |
 
 ## Hạt giống và số lần chạy
 `HAT_GIONG = 20262027`; lần chạy thứ i dùng hạt giống `HAT_GIONG + i`, i = 0…4 (20262027…20262031). Mọi con số báo cáo là trung bình ± độ lệch chuẩn của 5 lần chạy; mỗi lần chia lại dữ liệu 80/20 phân tầng.
