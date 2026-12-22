@@ -1,5 +1,4 @@
 ## 👥 Thành viên nhóm
-## 👥 Thành viên nhóm
 
 | Họ và tên | MSSV | Bài tập cá nhân |
 |-----------|:----:|-----------------|
