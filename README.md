@@ -2,7 +2,7 @@
 
 | Họ và tên | MSSV | Bài tập cá nhân |
 |-----------|:----:|-----------------|
-|     Phan Huỳnh Quốc Bảo      | 2001240038     |       [HocMay_BTCN_2001240038/](01_BaiTapCaNhan/HocMay.zip         |
+|     Phan Huỳnh Quốc Bảo      | 2001240038     |       [HocMay_BTCN_2001240038/](01_BaiTapCaNhan/HocMay_BTCN_2001240425/.zip)        |
 |         Trần Thanh Tâm  |   2001240425   |        [HocMay_BTCN_2001240425/](01_BaiTapCaNhan/HocMay_BTCN_2001240425/)         |
 |     Lương Ánh Chi      |   2001240050   |       [HocMay_BTCN_2001240050/](01_BaiTapCaNhan/HocMay_BTCN_2001240050/)          |
 |     Trương Hoài Bảo      |   2001240042   |                 |
